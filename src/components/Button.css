@@ -1,0 +1,44 @@
+.button {
+    background-color: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 5px 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+
+    &:hover {
+        background-color: #6d28d9;
+    }
+
+    &:active {
+        transform: scale(0.96);
+    }
+}
+
+.card-img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    .button {
+        background-color: gray;
+
+        &:hover {
+            background-color: #555;
+        }
+
+        &:active {
+            transform: scale(0.96);
+        }
+    }
+}
+
+.framework {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
